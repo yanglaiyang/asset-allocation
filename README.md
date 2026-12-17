@@ -108,6 +108,10 @@ python3 scripts/fetch_thermometer.py --file data.md --advice
 
 This tool is for educational and reference purposes only. It does not constitute investment advice. Historical data does not predict future performance. Investment involves risk; please invest cautiously based on your own risk tolerance and financial situation.
 
+## Author
+
+[yanglaiyang](https://yanglaiyang.online/)
+
 ## License
 
 MIT
